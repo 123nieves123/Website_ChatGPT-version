@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trainingsplan Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Trainingsplan-Generator für Fussballerinnen</h2>
+
+    <h5>
+      Fussball ist eine Sportart, die deinem Körper viel abverlangt. Mit einem Trainingsplan, der auf deine individuellen Ziele und Bedürfnisse abgestimmt ist, wirst du auf dem Platz athletisch dominieren und gleichzeitig dein Verletzungsrisiko mindern können. Dieser Trainingsplan-Generator geht Hand in Hand mit dem schriftlichen Theorieteil meiner Maturitätsarbeit. Lies diesen aufmerksam durch, bevor du dich in das Training stürzt, um zentrale Details zum optimalen Trainingsstil zu erfahren. Die Wirksamkeit der Trainingspläne über einen Zeitraum von nur neun Wochen wurde experimentell nachgewiesen.
+    <h6>
+      Achtung: Höre stets auf deinen Körper! Passe Übungen, die sich unangenehm anfühlen, oder Gewichte, die zu schwer sind, deinem aktuellen Wohlbefinden an. Eine saubere Ausführung steht immer an erster Stelle. Viel Spass und ein erfolgreiches Training!
+    </h6>
+
+    <label for="training-type">Trainingsart:</label>
+    <select id="training-type">
+      <option value="">-- wählen --</option>
+      <option value="endurance">Ausdauer (Kondition)</option>
+      <option value="strength">Kraft</option>
+      <option value="speed">Schnelligkeit</option>
+    </select>
+
+    <div id="strength-focus-container" style="display: none;">
+      <label for="strength-focus">Kraft-Fokus:</label>
+      <select id="strength-focus">
+        <option value="">-- wählen --</option>
+        <option value="lower-body">Unterkörper</option>
+        <option value="upper-body">Oberkörper</option>
+        <option value="core">Core (Bauch & Rumpf)</option>
+        <option value="full-body">Ganzkörper</option>
+      </select>
+    </div>
+
+    <label for="season-timing">Season-Zeitpunkt:</label>
+    <select id="season-timing">
+      <option value="">-- wählen --</option>
+      <option value="inseason">Inseason</option>
+      <option value="offseason">Offseason</option>
+    </select>
+
+    <label for="intensity">Intensität:</label>
+    <select id="intensity">
+      <option value="">-- wählen --</option>
+      <option value="low">Leicht</option>
+      <option value="medium">Mittel</option>
+      <option value="high">Hoch</option>
+    </select>
+
+    <label for="cycle-phase">Menstruationszyklus-Phase:</label>
+    <select id="cycle-phase">
+      <option value="">-- wählen --</option>
+      <option value="menstruation">Menstruation</option>
+      <option value="follicular">Follikel</option>
+      <option value="luteal">Lutealphase</option>
+      <option value="prämenstruation">Prämenstruelle Phase</option>
+    </select>
+
+    <label for="equipment">Equipment:</label>
+    <select id="equipment">
+      <option value="">-- wählen --</option>
+      <option value="no equipment">Ohne Equipment</option>
+      <option value="gym">Gym (Geräte und Gewichte)</option>
+    </select>
+
+    <label for="duration">Zeitaufwand:</label>
+    <select id="duration">
+      <option value="">-- wählen --</option>
+      <option value="30">30 Minuten</option>
+      <option value="60">60 Minuten</option>
+      <option value="90">90 Minuten</option>
+    </select>
+
+    <button id="generate-plan">Trainingsplan generieren</button>
+
+    <div id="plan"></div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
+
